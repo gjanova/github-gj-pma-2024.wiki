@@ -1,5 +1,3 @@
-# Principy ukládání dat v Android vývoji
-
 V Androidu existuje několik způsobů, jak ukládat data. Každý z nich je vhodný pro jiný typ dat a situaci, a proto je důležité rozumět jejich vlastnostem a výhodám.
 
 ## 1. SharedPreferences
